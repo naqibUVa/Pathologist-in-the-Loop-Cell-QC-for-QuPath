@@ -95,7 +95,7 @@ The [user guide](docs/USER_GUIDE.md) covers keyboard shortcuts, saving, the log 
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TB
     G["Image + cell GeoJSON"] --> Q
     subgraph Q["QuPath"]
         V["Viewer and cell objects"] <--> S["cell_review.groovy<br/>small local web server"]
