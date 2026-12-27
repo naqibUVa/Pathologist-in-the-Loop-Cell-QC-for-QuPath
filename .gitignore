@@ -1,0 +1,16 @@
+# Never commit slides, cell files, QuPath projects or review logs. Only the public example is allowed.
+*.tif
+*.tiff
+*.svs
+*.ndpi
+*.czi
+*.geojson
+*.qpdata
+*.qpproj*
+*review_log.csv
+!example/tcga_hnsc_crop.ome.tif
+!example/tcga_hnsc_crop_cells.geojson
+.DS_Store
+._*
+__pycache__/
+/training/
